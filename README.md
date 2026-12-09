@@ -1,2 +1,3 @@
 # My py.game
-> Idejas: Slime game :D
+> Š. Bitko, 10.b
+Sākums manam py.game
